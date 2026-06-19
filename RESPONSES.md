@@ -1,4 +1,4 @@
-# Written Responses — Saronic Take-Home
+# Written Responses
 
 ## 1. Walk us through your decisions
 
